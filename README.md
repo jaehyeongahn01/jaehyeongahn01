@@ -56,6 +56,16 @@ I am a Molecular Biotechnology graduate from Ghent University, with experience i
 </td>
 </tr>
 <tr>
+<td width="190" align="center" valign="middle"><a href="https://github.com/jaehyeongahn01/caselens-3d"><img src="https://raw.githubusercontent.com/jaehyeongahn01/caselens-3d/main/docs/images/caselens-landing.png" width="180" alt="CaseLens 3D landing page"></a></td>
+<td valign="top">
+<h3>CaseLens 3D</h3>
+<p><sub>Medical imaging AI · RAG agent · 3D web platform · 2026</sub></p>
+<p>A learning platform that extends 2D brain MRI classification, segmentation, and Grad-CAM experiments into a 3D viewer for real surgical brain tumor cases (ReMIND). An AI tutor answers with cited sources and operates the viewer. For education and research only.</p>
+<p><sub>ResNet-18 · U-Net · Grad-CAM · FastAPI · three.js · RAG · AWS Bedrock</sub></p>
+<p><a href="https://github.com/jaehyeongahn01/caselens-3d">Repository</a></p>
+</td>
+</tr>
+<tr>
 <td width="190" align="center" valign="middle"><a href="https://github.com/jaehyeongahn01/nova"><img src="assets/nova.svg" width="180" alt="N.O.V.A. illustration"></a></td>
 <td valign="top">
 <h3>N.O.V.A.</h3>

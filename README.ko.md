@@ -56,6 +56,16 @@ Ghent University에서 분자생명공학을 전공했으며, 의료 AI, 3D 재�
 </td>
 </tr>
 <tr>
+<td width="190" align="center" valign="middle"><a href="https://github.com/jaehyeongahn01/caselens-3d"><img src="https://raw.githubusercontent.com/jaehyeongahn01/caselens-3d/main/docs/images/caselens-landing.png" width="180" alt="CaseLens 3D landing page"></a></td>
+<td valign="top">
+<h3>CaseLens 3D</h3>
+<p><sub>의료 영상 AI · RAG 에이전트 · 3D 웹 플랫폼 · 2026</sub></p>
+<p>뇌 MRI 2D 분류·분할·Grad-CAM 실험을 실제 뇌종양 수술 MRI 증례(ReMIND)의 3D 뷰어로 확장한 학습 플랫폼입니다. AI 튜터가 출처를 인용해 답하고 뷰어를 직접 조작합니다. 교육·연구용입니다.</p>
+<p><sub>ResNet-18 · U-Net · Grad-CAM · FastAPI · three.js · RAG · AWS Bedrock</sub></p>
+<p><a href="https://github.com/jaehyeongahn01/caselens-3d">저장소</a></p>
+</td>
+</tr>
+<tr>
 <td width="190" align="center" valign="middle"><a href="https://github.com/jaehyeongahn01/nova"><img src="assets/nova.svg" width="180" alt="N.O.V.A. illustration"></a></td>
 <td valign="top">
 <h3>N.O.V.A.</h3>
